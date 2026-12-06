@@ -1,0 +1,81 @@
+/* Ronald Katende: minimal, static academic website. No frameworks or JavaScript required. */
+:root {
+  --bg: #fafaf8;
+  --text: #1b252d;
+  --secondary: #4c5a64;
+  --muted: #66717a;
+  --link: #275573;
+  --rule: #dce2e3;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; background: var(--bg); }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  line-height: 1.58;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: #17384c; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+.skip-link { position: absolute; left: -9999px; top: 0; padding: .6rem 1rem; background: white; z-index: 10; }
+.skip-link:focus { left: 1rem; top: 1rem; }
+.page { width: min(820px, calc(100% - 52px)); margin: 0 auto; padding: 74px 0 90px; }
+.masthead { border-bottom: 1px solid var(--rule); padding-bottom: 31px; }
+h1, h2, h3, .subtitle, .affiliation, .profile-links, .date, .footer-small {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+h1 { font-size: clamp(2.55rem, 5vw, 3.4rem); letter-spacing: -0.045em; font-weight: 710; line-height: 1.14; margin: 0 0 12px; }
+.subtitle { color: var(--secondary); font-size: clamp(1rem, 2.1vw, 1.12rem); line-height: 1.45; margin: 0 0 4px; }
+.affiliation { color: var(--secondary); font-size: .98rem; margin: 0 0 13px; }
+.affiliation a { color: inherit; }
+.profile-links { font-size: .9rem; color: var(--secondary); line-height: 1.8; }
+.profile-links a { white-space: nowrap; }
+.profile-links span { padding: 0 .34rem; color: #9ba2a7; }
+.intro { padding-top: 24px; }
+.intro p { margin: 0 0 14px; max-width: 70ch; }
+.section { margin-top: 43px; padding-top: 22px; border-top: 1px solid var(--rule); }
+h2 { font-weight: 720; color: var(--secondary); letter-spacing: .075em; text-transform: uppercase; font-size: .83rem; line-height: 1.3; margin: 0 0 22px; }
+.entry { display: grid; grid-template-columns: 124px minmax(0, 1fr); column-gap: 22px; margin-bottom: 17px; }
+.entry:last-child { margin-bottom: 0; }
+.date { font-size: .87rem; color: var(--muted); line-height: 1.5; padding-top: 2px; font-variant-numeric: tabular-nums; margin: 0; }
+.entry-text p { margin: 0; }
+.entry-text strong { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-weight: 650; font-size: .98rem; }
+.entry-text .detail { color: var(--secondary); margin-top: 4px; font-size: .96rem; }
+.pub-group + .pub-group { margin-top: 25px; }
+h3 { color: var(--link); font-size: .97rem; font-weight: 660; margin: 0 0 10px; }
+.pub-list { list-style: none; margin: 0; padding: 0; }
+.pub-list li + li { margin-top: 15px; }
+.pub-list li > a { color: var(--text); font-weight: bold; text-decoration: none; }
+.pub-list li > a:hover, .pub-list li > a:focus-visible { color: var(--link); text-decoration: underline; }
+.pub-list span { display: block; color: var(--secondary); font-size: .95rem; line-height: 1.5; }
+.pub-list em { font-style: italic; }
+.all-papers { margin: 22px 0 0; font-size: .95rem; }
+.footer { margin-top: 46px; padding-top: 23px; border-top: 1px solid var(--rule); }
+.footer p { margin: 0; }
+.footer-small { margin-top: 12px !important; font-size: .82rem; color: var(--muted); }
+@media (max-width: 620px) {
+  body { font-size: 16px; line-height: 1.6; }
+  .page { width: min(100% - 36px, 820px); padding: 40px 0 58px; }
+  h1 { letter-spacing: -.035em; }
+  .masthead { padding-bottom: 22px; }
+  .intro { padding-top: 23px; }
+  .section { margin-top: 33px; padding-top: 18px; }
+  .entry { grid-template-columns: 1fr; gap: 3px; margin-bottom: 19px; }
+  .date { font-size: .84rem; }
+  .profile-links span { padding: 0 .17rem; }
+  .pub-list li + li { margin-top: 16px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media print {
+  :root { --bg: #ffffff; }
+  body { font-size: 11pt; }
+  .page { width: 100%; padding: 0; }
+  a { color: inherit; }
+  .skip-link { display: none; }
+  .section, .entry, .pub-list li { break-inside: avoid; }
+}
