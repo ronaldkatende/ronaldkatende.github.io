@@ -1,19 +1,23 @@
-# Ronald Katende — dark academic research profile
+# Ronald Katende — dark, minimal academic website
 
-A minimal, text-first academic website for GitHub Pages. Dark charcoal theme, 18px body type on desktop and 17px on mobile, no JavaScript or external dependencies.
+The homepage is a single HTML file with embedded CSS. Its layout uses a **dark charcoal background** and **24px body text on desktop (22px on mobile)**. Paper titles are standard-weight hyperlinks to their DOI pages. The current research section has two numbered problems and no bold emphasis.
 
-## Update the live site
+## How to upload to GitHub Pages
 
-1. Back up your existing repository at https://github.com/ronaldkatende/ronaldkatende.github.io.
-2. Extract the ZIP and upload the extracted files to the **repository root** on the published branch, replacing files of the same name. Do not upload the ZIP itself or nest everything in a subfolder.
-3. **Preserve the existing `cv/` directory** (including `cv/Ronald_Katende_CV_2026.pdf`) and `books/` if in use. The ZIP intentionally does not contain those folders.
-4. Commit and check https://ronaldkatende.github.io/. Hard refresh if the browser shows cached styles.
+1. Back up your current `ronaldkatende.github.io` repository.
+2. Extract the ZIP on your computer.
+3. Upload **the extracted files**, not the ZIP and not an extra enclosing folder, into the repository root on GitHub. Replace files with matching names, including `index.html` and `style.css`.
+4. **Do not delete your existing `cv/` and `books/` folders**. This ZIP does not include any PDFs or books. Its CV link references `cv/Ronald_Katende_CV_2026.pdf` as in the previous version; verify that this PDF is still at that exact location.
+5. Commit, then check https://ronaldkatende.github.io/. If an older design remains in your browser, use Ctrl+Shift+R to refresh without cache. If it still looks unchanged, check that GitHub Pages is deploying the root branch you updated.
 
-## Sections
+The dark CSS is included **inside `index.html`**, so old cached stylesheets cannot override the homepage colors or text size. A standalone `style.css` is also provided. These are static files and need no build step, dependencies, JavaScript, or external fonts.
 
-- Header: research identity, academic affiliation and profile links.
-- Education: PhD only.
-- Selected publications: six curated papers and a Google Scholar link for the complete list.
-- Current research: the guiding question and two active directions (reliable SciML; task-sufficient computation).
+## Homepage content
 
-Legacy URLs redirect to relevant homepage sections. Change content in `index.html` and colors/font sizes in `style.css`. No frameworks or build steps are needed.
+- Name, research fields, Kabale University affiliation, and visible research email (`rkatende2024@gmail.com`).
+- Google Scholar, ORCID, GitHub, and CV links.
+- PhD (Makerere University; doctoral research at University of Bergen).
+- Six selected publications linked by DOI, with Google Scholar for the full list.
+- Guiding question and two numbered current research problems.
+
+The old university email is absent from all files in this ZIP. Existing documents retained separately in the repository, such as the CV PDF, are not changed by this update.

@@ -1,90 +1,79 @@
-/* Ronald Katende — minimal, dark academic website. No frameworks or JavaScript. */
+/* Ronald Katende — minimal, large-type, dark academic website. */
 :root {
   color-scheme: dark;
-  --bg: #111820;
-  --text: #eff3f7;
-  --secondary: #cad4df;
-  --muted: #b1becc;
-  --link: #94caff;
-  --link-hover: #c8e5ff;
-  --rule: #33414d;
+  --background: #090e16;
+  --foreground: #f2f5fa;
+  --soft: #dbe2eb;
+  --muted: #b9c7d6;
+  --link: #a5d6ff;
+  --hover: #d5edff;
+  --border: #334254;
 }
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; background: var(--bg); font-size: 16px; }
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--background); color-scheme: dark; scroll-behavior: smooth; }
 body {
+  background: var(--background);
+  color: var(--foreground);
   margin: 0;
-  background: var(--bg);
-  color: var(--text);
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 18px;
-  line-height: 1.72;
+  font: 400 24px/1.58 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, Helvetica, sans-serif;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
-a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; }
-a:hover { color: var(--link-hover); }
+a { color: var(--link); text-decoration: underline; text-decoration-thickness: 1.25px; text-underline-offset: .16em; }
+a:hover { color: var(--hover); }
 a:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
-.skip-link { position: absolute; left: -9999px; top: 0; padding: .6rem 1rem; color: var(--text); background: #20303f; z-index: 10; }
-.skip-link:focus { left: 1rem; top: 1rem; }
-.page { width: min(820px, calc(100% - 56px)); margin: 0 auto; padding: 68px 0 88px; }
-.masthead { border-bottom: 1px solid var(--rule); padding-bottom: 34px; }
-h1, h2, h3, .subtitle, .affiliation, .profile-links, .date, .footer-small {
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-}
-h1 { font-size: clamp(2.65rem, 5vw, 3.6rem); letter-spacing: -.04em; font-weight: 720; line-height: 1.15; margin: 0 0 15px; }
-.subtitle { color: var(--secondary); font-size: 18px; line-height: 1.55; margin: 0 0 7px; }
-.affiliation { color: var(--secondary); font-size: 17px; line-height: 1.65; margin: 0 0 15px; }
-.affiliation a { color: var(--link); }
-.profile-links { font-size: 17px; color: var(--secondary); line-height: 1.9; }
-.profile-links a { white-space: nowrap; }
-.profile-links span { padding: 0 .30rem; color: var(--muted); }
-.intro { padding-top: 28px; }
-.intro p { margin: 0 0 18px; max-width: 70ch; }
-.section { margin-top: 48px; padding-top: 27px; border-top: 1px solid var(--rule); }
-h2 { font-weight: 730; color: var(--secondary); letter-spacing: .045em; text-transform: uppercase; font-size: 17px; line-height: 1.45; margin: 0 0 25px; }
-.entry { display: grid; grid-template-columns: 135px minmax(0, 1fr); column-gap: 25px; margin-bottom: 23px; }
-.entry:last-child { margin-bottom: 0; }
-.date { font-size: 16px; color: var(--muted); line-height: 1.6; padding-top: 3px; font-variant-numeric: tabular-nums; margin: 0; }
-.entry-text p { margin: 0; }
-.entry-text strong { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-weight: 690; font-size: 18px; }
-.entry-text .detail { color: var(--secondary); margin-top: 8px; font-size: 17px; line-height: 1.65; }
-.pub-group + .pub-group { margin-top: 30px; }
-h3 { color: var(--link); font-size: 18px; font-weight: 680; margin: 0 0 14px; line-height: 1.5; }
-.pub-list { list-style: none; margin: 0; padding: 0; }
-.pub-list li + li { margin-top: 22px; }
-.pub-list li > a { color: var(--text); font-weight: bold; text-decoration: none; }
-.pub-list li > a:hover, .pub-list li > a:focus-visible { color: var(--link); text-decoration: underline; }
-.pub-list span { display: block; color: var(--secondary); font-size: 16px; line-height: 1.65; margin-top: 3px; }
+.skip-link { position: absolute; top: -100px; left: 16px; background: #25384c; padding: 8px 14px; z-index: 10; }
+.skip-link:focus { top: 16px; }
+.page { width: min(940px, calc(100% - 72px)); margin-inline: auto; padding: 76px 0 92px; }
+.masthead { padding-bottom: 37px; border-bottom: 1px solid var(--border); }
+h1 { font-size: clamp(54px, 5.8vw, 74px); line-height: 1.1; font-weight: 620; letter-spacing: -.04em; margin: 0 0 26px; }
+.subtitle, .affiliation, .profile-links { font-size: 24px; line-height: 1.55; }
+.subtitle { color: var(--soft); margin: 0 0 10px; }
+.affiliation { color: var(--soft); margin: 0 0 22px; }
+.profile-links { display: flex; flex-wrap: wrap; column-gap: 17px; row-gap: 4px; }
+.profile-links span { display: none; }
+.profile-links a { display: inline-block; overflow-wrap: anywhere; }
+.section { margin-top: 51px; padding-top: 34px; border-top: 1px solid var(--border); }
+.masthead + .section { border-top: none; padding-top: 0; margin-top: 44px; }
+h2 { margin: 0 0 25px; font-size: 29px; line-height: 1.3; letter-spacing: 0; text-transform: none; color: var(--foreground); font-weight: 550; }
+.degree { margin: 0; color: var(--foreground); }
+.pub-list { padding-left: 0; list-style: none; margin: 0; }
+.pub-list li { margin: 0; }
+.pub-list li + li { margin-top: 29px; }
+.pub-list li > a { color: var(--link); font-weight: 400; text-decoration: underline; text-decoration-thickness: 1.25px; text-underline-offset: 3px; }
+.pub-list li > a:hover { color: var(--hover); }
+.pub-list span { display: block; color: var(--soft); font-size: 23px; line-height: 1.52; margin-top: 6px; }
 .pub-list em { font-style: italic; }
-.all-papers { margin: 26px 0 0; font-size: 17px; }
-.footer { margin-top: 50px; padding-top: 26px; border-top: 1px solid var(--rule); }
+.all-papers { margin: 34px 0 0; }
+.research-question { margin: 0 0 20px; font-weight: 400; color: var(--foreground); font-size: 26px; line-height: 1.48; }
+.research-lead { margin: 0 0 18px; }
+.research-list { margin: 0; padding-left: 1.35em; }
+.research-list li { padding-left: .1em; }
+.research-list li + li { margin-top: 21px; }
+.research-list li::marker { color: var(--link); }
+.footer { margin-top: 70px; padding-top: 27px; border-top: 1px solid var(--border); color: var(--muted); font-size: 22px; }
 .footer p { margin: 0; }
-.footer-small { margin-top: 13px !important; font-size: 16px; color: var(--muted); }
-@media (max-width: 620px) {
-  body { font-size: 17px; line-height: 1.7; }
-  .page { width: min(100% - 38px, 820px); padding: 41px 0 62px; }
-  h1 { letter-spacing: -.035em; }
-  .masthead { padding-bottom: 26px; }
-  .intro { padding-top: 24px; }
-  .section { margin-top: 38px; padding-top: 22px; }
-  .entry { grid-template-columns: 1fr; gap: 5px; margin-bottom: 22px; }
-  .entry-text strong { font-size: 17px; }
-  .profile-links span { padding: 0 .16rem; }
-  .pub-list li + li { margin-top: 20px; }
+@media (max-width: 700px) {
+  body { font-size: 22px; line-height: 1.54; }
+  .page { width: calc(100% - 36px); padding: 45px 0 70px; }
+  h1 { font-size: clamp(43px, 10.5vw, 57px); margin-bottom: 20px; }
+  .subtitle, .affiliation { font-size: 22px; line-height: 1.5; }
+  .profile-links { font-size: 21px; column-gap: 14px; row-gap: 5px; }
+  .affiliation { margin-bottom: 20px; }
+  .masthead { padding-bottom: 29px; }
+  .section { margin-top: 39px; padding-top: 29px; }
+  .masthead + .section { margin-top: 35px; }
+  h2 { font-size: 27px; margin-bottom: 22px; }
+  .pub-list li + li { margin-top: 26px; }
+  .pub-list span { font-size: 21px; }
+  .research-question { font-size: 23px; }
+  .footer { font-size: 20px; margin-top: 49px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media print {
-  :root { color-scheme: light; --bg: #ffffff; --text: #111111; --secondary: #333333; --muted: #555555; --link: #222222; --rule: #aaaaaa; }
-  body { font-size: 11pt; }
+  :root { color-scheme: light; --background: #fff; --foreground: #111; --soft: #333; --muted: #555; --link: #111; --border: #aaa; }
+  body { font-size: 12pt; }
   .page { width: 100%; padding: 0; }
-  a { color: inherit; }
   .skip-link { display: none; }
-  .section, .entry, .pub-list li { break-inside: avoid; }
+  .section, .pub-list li { break-inside: avoid; }
 }
-
-/* Research-first profile: concise PhD, a single guiding question, and two directions. */
-.masthead + .section { border-top: 0; margin-top: 34px; padding-top: 0; }
-.degree { margin: 0; color: var(--secondary); }
-.degree strong { color: var(--text); }
-.research-question { margin: 0 0 18px; font-weight: 600; color: var(--text); font-size: 1.12em; line-height: 1.6; }
-.research-directions { margin: 0; max-width: 70ch; }

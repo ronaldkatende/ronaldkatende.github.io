@@ -4,15 +4,14 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="dark" name="color-scheme"/>
-<meta content="#111820" name="theme-color"/>
-<meta content="Ronald Katende — applied mathematics, reliable scientific machine learning, and task-sufficient computation. PhD in Mathematics, Makerere University; Kabale University, Uganda." name="description"/>
+<meta content="#090e16" name="theme-color"/>
+<meta content="Ronald Katende. Research in scientific computing, numerical analysis and scientific machine learning. PhD at Makerere University, with doctoral research at the University of Bergen." name="description"/>
 <meta content="Ronald Katende" name="author"/>
 <meta content="profile" property="og:type"/>
 <meta content="Ronald Katende | Mathematics &amp; Scientific Machine Learning" property="og:title"/>
 <meta content="How much information and computation is needed to solve scientific problems reliably? Selected publications and current research." property="og:description"/>
 <meta content="https://ronaldkatende.github.io/" property="og:url"/>
 <link href="https://ronaldkatende.github.io/" rel="canonical"/>
-<link href="style.css" rel="stylesheet"/>
 <title>Ronald Katende | Mathematics &amp; Scientific Machine Learning</title>
 <script type="application/ld+json">{
     "@context": "https://schema.org",
@@ -27,7 +26,86 @@
       "https://github.com/ronaldkatende"
     ]
   }</script>
-</head>
+<style>/* Ronald Katende — minimal, large-type, dark academic website. */
+:root {
+  color-scheme: dark;
+  --background: #090e16;
+  --foreground: #f2f5fa;
+  --soft: #dbe2eb;
+  --muted: #b9c7d6;
+  --link: #a5d6ff;
+  --hover: #d5edff;
+  --border: #334254;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--background); color-scheme: dark; scroll-behavior: smooth; }
+body {
+  background: var(--background);
+  color: var(--foreground);
+  margin: 0;
+  font: 400 24px/1.58 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+a { color: var(--link); text-decoration: underline; text-decoration-thickness: 1.25px; text-underline-offset: .16em; }
+a:hover { color: var(--hover); }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
+.skip-link { position: absolute; top: -100px; left: 16px; background: #25384c; padding: 8px 14px; z-index: 10; }
+.skip-link:focus { top: 16px; }
+.page { width: min(940px, calc(100% - 72px)); margin-inline: auto; padding: 76px 0 92px; }
+.masthead { padding-bottom: 37px; border-bottom: 1px solid var(--border); }
+h1 { font-size: clamp(54px, 5.8vw, 74px); line-height: 1.1; font-weight: 620; letter-spacing: -.04em; margin: 0 0 26px; }
+.subtitle, .affiliation, .profile-links { font-size: 24px; line-height: 1.55; }
+.subtitle { color: var(--soft); margin: 0 0 10px; }
+.affiliation { color: var(--soft); margin: 0 0 22px; }
+.profile-links { display: flex; flex-wrap: wrap; column-gap: 17px; row-gap: 4px; }
+.profile-links span { display: none; }
+.profile-links a { display: inline-block; overflow-wrap: anywhere; }
+.section { margin-top: 51px; padding-top: 34px; border-top: 1px solid var(--border); }
+.masthead + .section { border-top: none; padding-top: 0; margin-top: 44px; }
+h2 { margin: 0 0 25px; font-size: 29px; line-height: 1.3; letter-spacing: 0; text-transform: none; color: var(--foreground); font-weight: 550; }
+.degree { margin: 0; color: var(--foreground); }
+.pub-list { padding-left: 0; list-style: none; margin: 0; }
+.pub-list li { margin: 0; }
+.pub-list li + li { margin-top: 29px; }
+.pub-list li > a { color: var(--link); font-weight: 400; text-decoration: underline; text-decoration-thickness: 1.25px; text-underline-offset: 3px; }
+.pub-list li > a:hover { color: var(--hover); }
+.pub-list span { display: block; color: var(--soft); font-size: 23px; line-height: 1.52; margin-top: 6px; }
+.pub-list em { font-style: italic; }
+.all-papers { margin: 34px 0 0; }
+.research-question { margin: 0 0 20px; font-weight: 400; color: var(--foreground); font-size: 26px; line-height: 1.48; }
+.research-lead { margin: 0 0 18px; }
+.research-list { margin: 0; padding-left: 1.35em; }
+.research-list li { padding-left: .1em; }
+.research-list li + li { margin-top: 21px; }
+.research-list li::marker { color: var(--link); }
+.footer { margin-top: 70px; padding-top: 27px; border-top: 1px solid var(--border); color: var(--muted); font-size: 22px; }
+.footer p { margin: 0; }
+@media (max-width: 700px) {
+  body { font-size: 22px; line-height: 1.54; }
+  .page { width: calc(100% - 36px); padding: 45px 0 70px; }
+  h1 { font-size: clamp(43px, 10.5vw, 57px); margin-bottom: 20px; }
+  .subtitle, .affiliation { font-size: 22px; line-height: 1.5; }
+  .profile-links { font-size: 21px; column-gap: 14px; row-gap: 5px; }
+  .affiliation { margin-bottom: 20px; }
+  .masthead { padding-bottom: 29px; }
+  .section { margin-top: 39px; padding-top: 29px; }
+  .masthead + .section { margin-top: 35px; }
+  h2 { font-size: 27px; margin-bottom: 22px; }
+  .pub-list li + li { margin-top: 26px; }
+  .pub-list span { font-size: 21px; }
+  .research-question { font-size: 23px; }
+  .footer { font-size: 20px; margin-top: 49px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media print {
+  :root { color-scheme: light; --background: #fff; --foreground: #111; --soft: #333; --muted: #555; --link: #111; --border: #aaa; }
+  body { font-size: 12pt; }
+  .page { width: 100%; padding: 0; }
+  .skip-link { display: none; }
+  .section, .pub-list li { break-inside: avoid; }
+}
+</style></head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <main class="page" id="main">
@@ -36,33 +114,25 @@
 <p class="subtitle">Scientific Computing · Numerical Analysis · Scientific Machine Learning</p>
 <p class="affiliation">Department of Mathematics, <a href="https://www.kab.ac.ug/">Kabale University</a>, Uganda</p>
 <nav aria-label="Academic links" class="profile-links">
-<a href="mailto:rkatende@kab.ac.ug">Email</a><span aria-hidden="true">·</span>
+<a href="mailto:rkatende2024@gmail.com">rkatende2024@gmail.com</a><span aria-hidden="true">·</span>
 <a href="https://scholar.google.com/citations?user=SvIwEd8AAAAJ">Google Scholar</a><span aria-hidden="true">·</span>
 <a href="https://orcid.org/0000-0002-8545-1833">ORCID</a><span aria-hidden="true">·</span>
 <a href="https://github.com/ronaldkatende">GitHub</a><span aria-hidden="true">·</span>
 <a href="cv/Ronald_Katende_CV_2026.pdf">CV (PDF)</a>
 </nav>
 </header>
-
-
-
 <section aria-labelledby="education-title" class="section" id="education">
 <h2 id="education-title">Education</h2>
-<p class="degree"><strong>PhD in Mathematics</strong> · Makerere University, Uganda (2026)</p>
+<p class="degree">PhD in Mathematics (2026), Makerere University, Uganda, with doctoral research at the University of Bergen, Norway.</p>
 </section><section aria-labelledby="publications-title" class="section publications" id="publications">
-<h2 id="publications-title">Selected publications</h2><ol class="pub-list"><li><a href="https://doi.org/10.1016/j.cnsns.2026.109909">Non-Asymptotic Stability and Consistency Guarantees for Physics-Informed Neural Networks via Coercive Operator Analysis.</a><span>R. Katende. <em>Communications in Nonlinear Science and Numerical Simulation</em>, 2026.</span></li><li><a href="https://doi.org/10.1080/27684830.2026.2743449">Information Contraction and Stability under Inverse-Stable Memory Clocks in Data-Driven Learning.</a><span>R. Katende. <em>Research in Mathematics</em>, 2026.</span></li><li><a href="https://doi.org/10.56947/amcs.v25.392">A Proof of Convergence and Equivalence for 1D Finite Element Methods and ReLU Neural Networks.</a><span>R. Katende, H. Kasumba, G. Kakuba and J. M. Mango. <em>Annals of Mathematics and Computer Science</em>, 2024.</span></li><li><a href="https://doi.org/10.1017/dce.2026.10083">Stable Sparse-Sensor Full-Field Recovery for Industrial Digital Twins.</a><span>R. Katende. <em>Data-Centric Engineering</em>, 2026.</span></li><li><a href="https://doi.org/10.3934/acse.2026018">Prospective Regime Support for Scientific Machine Learning: Information-Limited Coverage, Selective Risk Control, and PDE Validation.</a><span>R. Katende and J. M. Magero. <em>Advances in Computational Science and Engineering</em>, 2026.</span></li><li><a href="https://doi.org/10.1016/j.mlwa.2025.100796">Rethinking Data-Efficient Artificial Intelligence for Low-Resource Settings.</a><span>R. Katende. <em>Machine Learning with Applications</em>, 2026.</span></li></ol>
-
-
+<h2 id="publications-title">Selected publications</h2><ol class="pub-list"><li><a href="https://doi.org/10.1016/j.cnsns.2026.109909" title="Read paper via DOI">Non-Asymptotic Stability and Consistency Guarantees for Physics-Informed Neural Networks via Coercive Operator Analysis.</a><span>R. Katende. <em>Communications in Nonlinear Science and Numerical Simulation</em>, 2026.</span></li><li><a href="https://doi.org/10.1080/27684830.2026.2743449" title="Read paper via DOI">Information Contraction and Stability under Inverse-Stable Memory Clocks in Data-Driven Learning.</a><span>R. Katende. <em>Research in Mathematics</em>, 2026.</span></li><li><a href="https://doi.org/10.56947/amcs.v25.392" title="Read paper via DOI">A Proof of Convergence and Equivalence for 1D Finite Element Methods and ReLU Neural Networks.</a><span>R. Katende, H. Kasumba, G. Kakuba and J. M. Mango. <em>Annals of Mathematics and Computer Science</em>, 2024.</span></li><li><a href="https://doi.org/10.1017/dce.2026.10083" title="Read paper via DOI">Stable Sparse-Sensor Full-Field Recovery for Industrial Digital Twins.</a><span>R. Katende. <em>Data-Centric Engineering</em>, 2026.</span></li><li><a href="https://doi.org/10.3934/acse.2026018" title="Read paper via DOI">Prospective Regime Support for Scientific Machine Learning: Information-Limited Coverage, Selective Risk Control, and PDE Validation.</a><span>R. Katende and J. M. Magero. <em>Advances in Computational Science and Engineering</em>, 2026.</span></li><li><a href="https://doi.org/10.1016/j.mlwa.2025.100796" title="Read paper via DOI">Rethinking Data-Efficient Artificial Intelligence for Low-Resource Settings.</a><span>R. Katende. <em>Machine Learning with Applications</em>, 2026.</span></li></ol>
 <p class="all-papers">The complete publication list is available on <a href="https://scholar.google.com/citations?user=SvIwEd8AAAAJ">Google Scholar</a>.</p>
 </section><section aria-labelledby="current-work-title" class="section" id="current-work">
 <h2 id="current-work-title">Current research</h2>
-<p class="research-question">What is the minimum information a machine must acquire, retain and process to solve a scientific problem reliably?</p>
-<p class="research-directions">I work on two connected problems: <strong>reliable scientific machine learning</strong> for differential equations and inverse problems, and <strong>task-sufficient computation</strong> that avoids unnecessary work in numerical algorithms and neural-network training. I seek mathematical guarantees supported by reproducible, end-to-end experiments.</p>
-</section>
-<footer class="footer" id="contact">
-<p>For research correspondence and collaboration: <a href="mailto:rkatende@kab.ac.ug">rkatende@kab.ac.ug</a></p>
-<p class="footer-small">Ronald Katende · Kabale University, Uganda</p>
-</footer>
+
+
+<p class="research-question">What is the minimum information a machine must acquire, retain and process to solve a scientific problem reliably?</p><p class="research-lead">This question guides my work. I am currently studying two problems:</p><ol class="research-list"><li>How can we make scientific machine learning reliable? I study when models for differential equations and inverse problems can be trusted, and how to check their errors.</li><li>How can we solve scientific problems with less computation? I study which information and calculations are really needed in numerical methods and neural-network training, and whether these savings hold in practice.</li></ol></section>
+<footer class="footer" id="contact"><p>Ronald Katende · Kabale University, Uganda</p></footer>
 </main>
 </body>
 </html>
