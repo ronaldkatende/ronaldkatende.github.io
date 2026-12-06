@@ -77,3 +77,6 @@ h2 { margin: 0 0 25px; font-size: 29px; line-height: 1.3; letter-spacing: 0; tex
   .skip-link { display: none; }
   .section, .pub-list li { break-inside: avoid; }
 }
+
+/* Keep the last section comfortable at the bottom, without an extra footer. */
+.section:last-child { padding-bottom: 4px; }

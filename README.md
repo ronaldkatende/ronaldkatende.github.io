@@ -1,23 +1,23 @@
-# Ronald Katende — dark, minimal academic website
+# Ronald Katende — minimal academic website
 
-The homepage is a single HTML file with embedded CSS. Its layout uses a **dark charcoal background** and **24px body text on desktop (22px on mobile)**. Paper titles are standard-weight hyperlinks to their DOI pages. The current research section has two numbered problems and no bold emphasis.
+A single-page GitHub Pages website with a true dark background, large readable typography, and no cards, pop-ups, animation, or unnecessary navigation.
 
-## How to upload to GitHub Pages
+## Page order
 
-1. Back up your current `ronaldkatende.github.io` repository.
-2. Extract the ZIP on your computer.
-3. Upload **the extracted files**, not the ZIP and not an extra enclosing folder, into the repository root on GitHub. Replace files with matching names, including `index.html` and `style.css`.
-4. **Do not delete your existing `cv/` and `books/` folders**. This ZIP does not include any PDFs or books. Its CV link references `cv/Ronald_Katende_CV_2026.pdf` as in the previous version; verify that this PDF is still at that exact location.
-5. Commit, then check https://ronaldkatende.github.io/. If an older design remains in your browser, use Ctrl+Shift+R to refresh without cache. If it still looks unchanged, check that GitHub Pages is deploying the root branch you updated.
+1. Ronald Katende — research fields, university affiliation, research email, academic links.
+2. Current research — the guiding research question and two numbered problems.
+3. Selected publications — six paper titles linked directly to their DOI pages, plus Google Scholar for the full record.
+4. Education — PhD at Makerere University with doctoral research at the University of Bergen.
 
-The dark CSS is included **inside `index.html`**, so old cached stylesheets cannot override the homepage colors or text size. A standalone `style.css` is also provided. These are static files and need no build step, dependencies, JavaScript, or external fonts.
+Body text is 24px on desktop and 22px on smaller screens. The homepage deliberately avoids bold paragraph text and uses underlined links for paper titles. It works without JavaScript, external fonts, or a build process.
 
-## Homepage content
+## Upload to GitHub Pages
 
-- Name, research fields, Kabale University affiliation, and visible research email (`rkatende2024@gmail.com`).
-- Google Scholar, ORCID, GitHub, and CV links.
-- PhD (Makerere University; doctoral research at University of Bergen).
-- Six selected publications linked by DOI, with Google Scholar for the full list.
-- Guiding question and two numbered current research problems.
+1. **Back up the current repository** at https://github.com/ronaldkatende/ronaldkatende.github.io.
+2. Extract the ZIP and upload **the files inside it** to the repository root (not the ZIP and not an enclosing directory). Replace `index.html`, `style.css` and the included legacy redirect pages.
+3. **Keep your existing `cv/` and `books/` folders and other documents.** They are not included in this package. The CV hyperlink points to `cv/Ronald_Katende_CV_2026.pdf`; check that the PDF is at this exact path and adjust the hyperlink if your filename is different.
+4. Commit your changes; then open https://ronaldkatende.github.io/. Use Ctrl+Shift+R if your browser continues to show the old version. Confirm that GitHub Pages deploys from the branch and folder you updated.
 
-The old university email is absent from all files in this ZIP. Existing documents retained separately in the repository, such as the CV PDF, are not changed by this update.
+The CSS is also embedded in `index.html`, so a previously cached external stylesheet should not restore the old light design. Older URLs such as `/about.html`, `/publications.html` and `/research.html` have redirect pages pointing to the relevant sections.
+
+The university email is not included in the distributed website files. The visible research email is `rkatende2024@gmail.com`. Existing PDFs left in your repository are not modified by this package.
