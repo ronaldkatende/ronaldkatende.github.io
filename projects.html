@@ -1,9 +1,93 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex,follow">
-<meta http-equiv="refresh" content="0; url=./index.html#current-work">
-<link rel="canonical" href="https://ronaldkatende.github.io/">
-<meta name="color-scheme" content="dark"><meta name="theme-color" content="#090e16"><link rel="stylesheet" href="style.css"><title>Redirecting | Ronald Katende</title></head>
-<body><main class="page"><p>This page has moved to <a href="./index.html#current-work">Ronald Katende's academic homepage</a>.</p></main></body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#090e16">
+<meta name="description" content="Applied research systems in electricity infrastructure, clinical early warning and rural water infrastructure.">
+<meta name="author" content="Ronald Katende">
+<meta property="og:title" content="Projects | Ronald Katende">
+<meta property="og:description" content="Applied research systems in electricity infrastructure, clinical early warning and rural water infrastructure.">
+<meta property="og:url" content="https://ronaldkatende.github.io/projects.html">
+<link rel="canonical" href="https://ronaldkatende.github.io/projects.html">
+<title>Projects | Ronald Katende</title>
+
+<style>
+/* Ronald Katende — minimal dark academic website. */
+:root { color-scheme: dark; --background:#090e16; --foreground:#f2f5fa; --soft:#dbe2eb; --muted:#b9c7d6; --link:#a5d6ff; --hover:#d5edff; --border:#334254; }
+*, *::before, *::after { box-sizing:border-box; }
+html { background:var(--background); color-scheme:dark; scroll-behavior:smooth; }
+body { background:var(--background); color:var(--foreground); margin:0; font:400 24px/1.58 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,Helvetica,sans-serif; -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility; }
+a { color:var(--link); text-decoration:underline; text-decoration-thickness:1.25px; text-underline-offset:.16em; overflow-wrap:anywhere; }
+a:hover { color:var(--hover); } a:focus-visible { outline:2px solid var(--link); outline-offset:4px; }
+.skip-link { position:absolute; top:-100px; left:16px; background:#25384c; padding:8px 14px; z-index:10; } .skip-link:focus { top:16px; }
+.page { width:min(940px,calc(100% - 72px)); margin-inline:auto; padding:76px 0 92px; }
+.masthead { padding-bottom:37px; border-bottom:1px solid var(--border); }
+h1 { font-size:clamp(54px,5.8vw,74px); line-height:1.1; font-weight:620; letter-spacing:-.04em; margin:0 0 26px; }
+.subtitle,.affiliation,.profile-links { font-size:24px; line-height:1.55; }
+.subtitle { color:var(--soft); margin:0 0 10px; } .affiliation { color:var(--soft); margin:0 0 22px; }
+.profile-links { display:flex; flex-wrap:wrap; column-gap:17px; row-gap:4px; } .profile-links span { display:none; } .profile-links a { display:inline-block; }
+.section { margin-top:51px; padding-top:34px; border-top:1px solid var(--border); } .masthead + .section { border-top:none; padding-top:0; margin-top:44px; }
+h2 { margin:0 0 25px; font-size:29px; line-height:1.3; font-weight:550; color:var(--foreground); }
+.degree { margin:0; color:var(--foreground); } .pub-list { padding-left:0; list-style:none; margin:0; } .pub-list li { margin:0; } .pub-list li + li { margin-top:29px; } .pub-list li > a { font-weight:400; } .pub-list span { display:block; color:var(--soft); font-size:23px; line-height:1.52; margin-top:6px; } .all-papers { margin:34px 0 0; }
+.research-question { margin:0 0 20px; font-weight:400; color:var(--foreground); font-size:26px; line-height:1.48; } .research-lead { margin:0 0 18px; } .research-list { margin:0; padding-left:1.35em; } .research-list li { padding-left:.1em; } .research-list li + li { margin-top:21px; } .research-list li::marker { color:var(--link); }
+.footer { margin-top:70px; padding-top:27px; border-top:1px solid var(--border); color:var(--muted); font-size:22px; } .footer p { margin:0; }
+.site-nav { display:flex; align-items:center; flex-wrap:wrap; gap:12px 24px; margin:0 0 30px; font-size:22px; } .site-nav a { display:inline-flex; align-items:center; gap:8px; } .site-nav svg { width:23px; height:23px; flex:none; } .site-nav [aria-current="page"] { color:var(--foreground); text-decoration:none; }
+.project-label { font-size:20px; color:var(--muted); margin:0 0 14px; } .project-section p { margin:0 0 20px; } .project-section h3 { font-size:23px; font-weight:550; margin:25px 0 8px; color:var(--soft); } .project-section h2 { margin-bottom:12px; } .project-section p:last-child { margin-bottom:0; } .section:last-child { padding-bottom:4px; }
+@media(max-width:700px) { body { font-size:22px; line-height:1.54; } .page { width:calc(100% - 36px); padding:45px 0 70px; } h1 { font-size:clamp(43px,10.5vw,57px); margin-bottom:20px; } .subtitle,.affiliation { font-size:22px; line-height:1.5; } .profile-links { font-size:21px; column-gap:14px; row-gap:5px; } .affiliation { margin-bottom:20px; } .masthead { padding-bottom:29px; } .section { margin-top:39px; padding-top:29px; } .masthead + .section { margin-top:35px; } h2 { font-size:27px; margin-bottom:22px; } .pub-list li + li { margin-top:26px; } .pub-list span { font-size:21px; } .research-question { font-size:23px; } .footer { font-size:20px; margin-top:49px; } .site-nav { font-size:21px; margin-bottom:25px; } .project-label { font-size:18px; } }
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+@media print { :root { color-scheme:light; --background:#fff; --foreground:#111; --soft:#333; --muted:#555; --link:#111; --border:#aaa; } body { font-size:12pt; } .page { width:100%; padding:0; } .skip-link { display:none; } .section,.pub-list li { break-inside:avoid; } }
+
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<main class="page" id="main">
+<header class="masthead">
+<nav class="site-nav" aria-label="Site navigation"><a href="./index.html">Home</a><a href="./projects.html" aria-current="page"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Projects</a><a href="./index.html#current-work">Research programme</a></nav>
+<h1>Projects</h1>
+<p class="subtitle">Ronald Katende · Department of Mathematics, Kabale University</p>
+<p class="research-question">How can limited information support reliable decisions in real systems?</p>
+<p class="affiliation">These projects translate my <a href="./index.html#current-work">research programme in reliable and resource-efficient scientific machine learning</a> into practical tools for energy, health and water infrastructure.</p>
+</header>
+<section class="section project-section" id="gridtwin" aria-labelledby="gridtwin-title">
+<h2 id="gridtwin-title">GridTwin Sentinel</h2>
+<p class="project-label">Electricity infrastructure · Working research software prototype (v5.0)</p>
+<p>GridTwin Sentinel is a low-compute early-warning and decision-support system for electricity distribution networks operating with limited sensors, staff and maintenance resources. Its aim is to recognise developing faults and deteriorating operating conditions early enough for utility engineers to investigate.</p>
+<h3>Research focus</h3>
+<p>The system combines multi-horizon forecasting, physical consistency checks, network topology, temporal evidence and uncertainty estimates. A rolling alert budget separates internal detection sensitivity from the number of interruptions sent to operators. It also explores how to prioritise inspections, sensor investment and maintenance under resource constraints.</p>
+<h3>Development and validation</h3>
+<p>The v5.0 prototype has been evaluated in computational studies using Uganda GIS-derived network structure with semi-synthetic telemetry and events. This tests the algorithm under controlled conditions, not its effectiveness in an operating utility. The next step is independent evaluation using time-stamped utility measurements, verified fault and outage records, and operator-supervised shadow testing. The system is read-only and does not issue switching or protection commands.</p>
+<h3>Connection to my research</h3>
+<p>GridTwin investigates how sparse observations can support reliable detection and localisation, and how to allocate limited computational and operational resources without sacrificing decision quality.</p>
+</section>
+<section class="section project-section" id="ammed" aria-labelledby="ammed-title">
+<h2 id="ammed-title">AMMED</h2>
+<p class="project-label">Clinical early warning · Retrospectively evaluated research prototype</p>
+<p>AMMED investigates how streaming physiological measurements can provide actionable advance warning of patient deterioration while controlling false alarms. It aims to preserve important historical information without requiring an unnecessarily large computational model.</p>
+<h3>Research focus</h3>
+<p>The architecture protects current and longer-timescale evidence while allowing causal temporal corrections. Its evaluation distinguishes conventional predictive accuracy from the ability to issue useful warnings sufficiently early at a controlled alert burden.</p>
+<h3>Development and validation</h3>
+<p>Retrospective research includes rhythm-onset and sepsis tasks, an external atrial-fibrillation dataset (SHDB-AF), and an independent hospital test using the PhysioNet 2019 sepsis data. Results support the value of temporal memory for early warning in these tests; strong conventional boosting models remain competitive. Prospective evaluation with clinical partners, ethical approval and an assessment of workflow and patient safety are still needed. AMMED is not a clinically approved device.</p>
+<h3>Connection to my research</h3>
+<p>AMMED examines what information about the past must be retained for a reliable future decision, and how to assess uncertainty and false-alarm risk when models are transferred to new populations.</p>
+</section>
+<section class="section project-section" id="majiveri" aria-labelledby="majiveri-title">
+<h2 id="majiveri-title">MajiVeri</h2>
+<p class="project-label">Rural water infrastructure · Interactive digital prototype; physical validation planned</p>
+<p>MajiVeri is a proposed evidence-based monitoring and verification system for small gravity-fed and hybrid water networks in southwestern Uganda, with an initial focus on Kigezi. It addresses the difficulty of distinguishing physical water losses, changing demand, source variability, supply interruptions and measurement faults when few sensors are available.</p>
+<h3>Research focus</h3>
+<p>The project combines hydraulic modelling, sparse pressure and flow measurements, uncertainty-aware diagnosis and independent field checks. Its objective is to determine which observations and verification actions are sufficient to guide maintenance and restore water services, including under climate-related variability.</p>
+<h3>Development and validation</h3>
+<p>An interactive digital demonstrator and reproducible computational experiments have been developed. Exploratory analysis covers 71 source-identified, nonrandom water-point survey records from Uganda, Malawi, Nepal and Ethiopia. These observations concern functionality at inspection, not hydraulic leak events or measured restoration times. The next stage is a calibrated physical test system and operator-supervised field feasibility studies, with evaluation of interruption duration, diagnostic reliability and maintenance costs. No field efficacy has yet been established.</p>
+<h3>Connection to my research</h3>
+<p>MajiVeri is an applied inverse problem: determining which faults can be distinguished from limited observations, when additional evidence is necessary, and how mathematical models can support reliable decisions at low cost.</p>
+</section>
+<section class="section" id="collaboration" aria-labelledby="collaboration-title">
+<h2 id="collaboration-title">Research collaboration</h2>
+<p>I welcome collaboration with researchers, clinicians, utility engineers and water-service organisations on mathematical development, independent validation and research funding. The three systems are research prototypes at different stages of development.</p>
+<p><a href="mailto:rkatende2024@gmail.com">rkatende2024@gmail.com</a> · <a href="./index.html#current-work">Research programme</a> · <a href="./index.html#publications">Selected publications</a></p>
+</section></main>
+</body>
 </html>
